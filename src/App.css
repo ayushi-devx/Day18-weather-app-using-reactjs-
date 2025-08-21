@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.main-div{
+    background-color: lightblue;
+   height: 500px;
+    width: 400px;
+    margin: auto;
+    text-align: center;
+   padding: 20px;
+   margin-top: 40px;
+   
+
+}
+.main-div input{
+    width: 200px;
+   
+
+    
+}
+.main-div p{
+    background-color: white;
+    height: 40px;
+    padding: 7px;
+    border-radius: 5px;
+}
+.weather-div img{
+    background-color: rgba(255, 255, 255, 0.216);
+    backdrop-filter: blur(10px);
+}
